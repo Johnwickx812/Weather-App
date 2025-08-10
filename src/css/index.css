@@ -1,0 +1,143 @@
+/* Reset and font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+#root {
+  height: 100vh;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Container simulating the body background */
+#body {
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Main card */
+#main {
+  background-color: rgba(171, 189, 200, 0.632);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Header */
+nav h1 {
+  font-size: 48px;
+  color: navy;
+  margin-bottom: 20px;
+}
+
+/* Input & button */
+#main2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+#text {
+  padding: 15px;
+  font-size: 18px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  background-color: #ecce99;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #e3ab29;
+}
+
+/* Weather display */
+#maindiv {
+  margin-top: 30px;
+  text-align: center;
+  max-width: 700px;
+  width: 100%;
+}
+
+#subdiv1 {
+  margin-bottom: 20px;
+}
+
+.name {
+  font-size: 42px;
+  font-weight: bold;
+  color: rgb(26, 76, 240);
+}
+
+.main_temp {
+  font-size: 48px;
+  margin: 10px 0;
+  color: #0759f2;
+}
+
+.descptn {
+  font-size: 24px;
+  text-transform: capitalize;
+  color: #e3ab29;
+}
+
+.mainw img {
+  width: 100px;
+}
+
+/* Details section */
+#details {
+  margin-top: 30px;
+}
+
+#details .heading {
+  font-size: 35px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #0759f2;
+}
+
+#columns {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap;
+}
+
+#left_col,
+#right_col {
+  font-size: 21px;
+  color: #3a34f1;
+}
+
+/* Divider */
+hr {
+  border: 1px solid white;
+  width: 100%;
+  margin-top: 30px;
+}
